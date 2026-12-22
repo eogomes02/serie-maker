@@ -1,0 +1,32 @@
+{
+  "style_base": "semi-realistic cinematic illustration, rich colors",
+  "negative_base": "blurry, text, watermark, distorted anatomy",
+  "negative_cenario_vazio": "people, human figures, faces, silhouettes",
+  "negative_retrato": "second person, crowd, duplicate person",
+  "personagens": {
+    "CLARA": {
+      "prompt": "adult woman, short copper red hair, green jacket, white shirt"
+    },
+    "MIGUEL": "adult man, curly black hair, navy blue sweater"
+  },
+  "expressoes": {
+    "MEDO": "worried expression"
+  },
+  "cenarios": {
+    "ESTACAO": "railway platform at night"
+  },
+  "objetos": {
+    "RELOGIO": "large brass wall clock"
+  },
+  "acoes": {
+    "ESPERA": "waiting beside the train tracks"
+  },
+  "cameras": {
+    "ABERTO": "wide establishing shot",
+    "MEDIO": "medium shot"
+  },
+  "luzes": {
+    "NOITE": "blue moonlight"
+  }
+}
+
