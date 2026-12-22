@@ -12,7 +12,7 @@ Coloque biblioteca.json na raiz do serie-maker, junto de gerar.py. O projeto inc
 
 ## Gerar e aprovar referências
 
-1. Inicie o ComfyUI local com C:\AI_STUDIO\comfyui\abrir.cmd e aguarde a porta 8188.
+1. Inicie o ComfyUI local com <caminho-do-comfyui>\abrir.cmd e aguarde a porta 8188.
 2. Na pasta serie-maker, rode **python gerar.py --referencias CLARA**. Troque CLARA pelo ID desejado. Cada execução cria uma pasta nova em candidatas/CLARA/ com data e hora. São seis pedidos separados de retratos, de frente, a 45 graus, de perfil, com alegria, medo e tristeza. O manifesto.json registra prompts e seeds. A geração inicial usa só a descrição, portanto a identidade pode variar.
 3. Confira as imagens. Crie referencias/CLARA/ e copie para lá apenas as aprovadas. Nomeie o melhor retrato principal.png. Use uma foto nítida com rosto centralizado. O fluxo recorta um quadrado central antes de aplicar IP-Adapter Plus Face.
 4. A prioridade é o arquivo com nome principal, depois o primeiro em ordem alfabética. PNG, JPG, JPEG e WebP são aceitos. Só uma referência entra por plano. O cliente envia uma cópia com nome baseado no conteúdo para a pasta input do ComfyUI em 127.0.0.1. Nenhuma candidata entra automaticamente em referencias.
@@ -49,5 +49,5 @@ Para cada plano compacto, informe personagens e ao menos um campo visual adicion
 
 ## Componentes instalados
 
-O arquivo personagem_api.json é um modelo de grafo preenchido por comfy.py. O diretório C:\AI_STUDIO\comfyui\ComfyUI_windows_portable\ComfyUI contém a extensão custom_nodes/ComfyUI_IPAdapter_plus (revisão a0f451a5113cf9becb0847b92884cb10cbdec0ef), models/ipadapter/ip-adapter-plus-face_sdxl_vit-h.safetensors, models/clip_vision/CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors e models/checkpoints/sd_xl_base_1.0.safetensors.
+O arquivo personagem_api.json é um modelo de grafo preenchido por comfy.py. O diretório <caminho-do-comfyui>\ComfyUI contém a extensão custom_nodes/ComfyUI_IPAdapter_plus (revisão a0f451a5113cf9becb0847b92884cb10cbdec0ef), models/ipadapter/ip-adapter-plus-face_sdxl_vit-h.safetensors, models/clip_vision/CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors e models/checkpoints/sd_xl_base_1.0.safetensors.
 
